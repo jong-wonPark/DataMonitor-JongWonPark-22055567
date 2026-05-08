@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DataMonitor/DataMonitor.vcxproj" Id="685249b4-b5a7-4011-9079-ef298d5a5bdd" />
+</Solution>

@@ -1,0 +1,25 @@
+# Visual Studio 빌드 출력
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.exp
+*.lib
+
+# Visual Studio 캐시 / 로컬 설정
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.tlog/
+
+# NuGet 패키지 (gmock 제거로 불필요)
+packages/
+
+# Claude Code 설정
+.claude/
